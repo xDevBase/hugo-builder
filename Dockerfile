@@ -23,7 +23,7 @@ RUN apk update && \
     rm -rf /var/cache/apk/*  && \
     ln -s /lib/libc.so.6 /usr/lib/libresolv.so.2
 
-ENV HUGO=0.170.1
+ENV HUGO=0.171.0
 ENV MINIFY=2.24.24
 
 RUN mkdir -p /usr/local/src && \
