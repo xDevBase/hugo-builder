@@ -95,12 +95,12 @@ The latest builds are:
 
 - [`latest`](https://github.com/xdevbase/hugo-builder/blob/main/Dockerfile)
 - [`latest-npm`](https://github.com/xdevbase/hugo-builder/blob/main/npm/Dockerfile)
+- [`0.172`](https://github.com/xdevbase/hugo-builder/blob/v0.172.0/Dockerfile)
+- [`0.172-npm`](https://github.com/xdevbase/hugo-builder/blob/v0.172.0/npm/Dockerfile)
 - [`0.171`](https://github.com/xdevbase/hugo-builder/blob/v0.171.2/Dockerfile)
 - [`0.171-npm`](https://github.com/xdevbase/hugo-builder/blob/v0.171.2/npm/Dockerfile)
 - [`0.170`](https://github.com/xdevbase/hugo-builder/blob/v0.170.1/Dockerfile)
 - [`0.170-npm`](https://github.com/xdevbase/hugo-builder/blob/v0.170.1/npm/Dockerfile)
-- [`0.169`](https://github.com/xdevbase/hugo-builder/blob/v0.169.0/Dockerfile)
-- [`0.169-npm`](https://github.com/xdevbase/hugo-builder/blob/v0.169.0/npm/Dockerfile)
 
 A complete list of available tags can be found on the [docker hub page](https://hub.docker.com/r/xdevbase/hugo-builder/tags).
 
