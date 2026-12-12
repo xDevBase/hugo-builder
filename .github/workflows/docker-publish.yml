@@ -74,6 +74,8 @@ jobs:
         with:
           context: .
           file: npm/Dockerfile
+          build-args: |
+            BASE_IMAGE=${{ env.TEST_TAG_BASE }}
           load: true
           tags: ${{ env.TEST_TAG_NPM }}
 
@@ -89,6 +91,8 @@ jobs:
         with:
           context: .
           file: npm/Dockerfile
+          build-args: |
+            BASE_IMAGE=${{ env.TEST_TAG_BASE }}
           push: true
           tags: ${{ steps.meta-npm.outputs.tags }}
           labels: ${{ steps.meta-npm.outputs.labels }}
