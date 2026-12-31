@@ -4,7 +4,7 @@
 # that can be found in the LICENSE file.
 #
 
-ARG BASE_IMAGE=xdevbase/hugo-builder:0.173
+ARG BASE_IMAGE=xdevbase/hugo-builder:0.174
 FROM ${BASE_IMAGE}
 
 LABEL maintainer="Thomas Harr <xdevthomas@gmail.com>" \
